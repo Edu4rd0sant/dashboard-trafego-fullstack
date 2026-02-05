@@ -1,0 +1,100 @@
+[
+  {
+    "nome": "Nova campanha de Tráfego",
+    "resultados": 168,
+    "cpa": 0.28053571,
+    "investimento": 47.13,
+    "alcance": 12443
+  },
+  {
+    "nome": "Nova campanha de Leads",
+    "resultados": 2,
+    "cpa": 17.015,
+    "investimento": 34.03,
+    "alcance": 1436
+  },
+  {
+    "nome": "Nova campanha de Leads",
+    "resultados": 23,
+    "cpa": 10.68086957,
+    "investimento": 245.66,
+    "alcance": 4497
+  },
+  {
+    "nome": "Teste - Nova campanha de Leads",
+    "resultados": 28,
+    "cpa": 8.63821429,
+    "investimento": 241.87,
+    "alcance": 4670
+  },
+  {
+    "nome": "[CONV] - Home Equity - Maceio — Cópia",
+    "resultados": 1,
+    "cpa": 77.28,
+    "investimento": 77.28,
+    "alcance": 3183
+  },
+  {
+    "nome": "HE - Maceió",
+    "resultados": 18,
+    "cpa": 20.63666667,
+    "investimento": 371.46,
+    "alcance": 6014
+  },
+  {
+    "nome": "Campanha Foto única HE- MCZ",
+    "resultados": 12,
+    "cpa": 10.21666667,
+    "investimento": 122.6,
+    "alcance": 3979
+  },
+  {
+    "nome": "Campanha video HE - MCZ (reconhecimento)",
+    "resultados": 29302,
+    "cpa": 1.48863559,
+    "investimento": 43.62,
+    "alcance": 29302
+  },
+  {
+    "nome": "Conjunto - HE - MCZ",
+    "resultados": 4,
+    "cpa": 24.4725,
+    "investimento": 97.89,
+    "alcance": 1526
+  },
+  {
+    "nome": "Campanha HE - MCZ",
+    "resultados": 9,
+    "cpa": 15.36,
+    "investimento": 138.24,
+    "alcance": 2534
+  },
+  {
+    "nome": "Teste AB zap e forms",
+    "resultados": 30,
+    "cpa": 0.91,
+    "investimento": 2026,
+    "alcance": 0
+  },
+  {
+    "nome": "HE - MCZ zap",
+    "resultados": 30,
+    "cpa": 37.89,
+    "investimento": 2026,
+    "alcance": 0
+  },
+  {
+    "nome": "HE- MCZ- FORMS",
+    "resultados": 30,
+    "cpa": 23.91,
+    "investimento": 2026,
+    "alcance": 0
+  },
+  {
+    "nome": "Campanha Foto única HE- MCZ — Cópia",
+    "resultados": 24,
+    "cpa": 5.84458333,
+    "investimento": 140.27,
+    "alcance": 4712
+  }
+]

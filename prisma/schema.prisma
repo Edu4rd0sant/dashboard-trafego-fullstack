@@ -1,0 +1,23 @@
+// web-dashboard/prisma/schema.prisma
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")  // <--- ESSA LINHA É OBRIGATÓRIA AGORA
+}
+
+model Campanha {
+  id              String   @id
+  nome            String
+  status          String
+  investimento    Float
+  leads           Int
+  alcance         Int
+  dataReferencia  DateTime
+  updatedAt       DateTime @updatedAt
+
+  @@index([dataReferencia])
+}
